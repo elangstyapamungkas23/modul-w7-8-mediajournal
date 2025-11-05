@@ -1,0 +1,25 @@
+name: modul_pratikum_w7_8
+description: Aplikasi Flutter untuk Modul W7-8 - MediaJournal (Widget Lanjutan, File I/O, Kamera, & Video)
+publish_to: 'none' # proyek lokal / tugas kampus, tidak dipublikasikan ke pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^1.0.7
+  path_provider: ^2.1.3
+  path: ^1.9.0
+  video_player: ^2.9.1
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.2
+
+flutter:
+  uses-material-design: true
